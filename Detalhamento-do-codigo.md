@@ -6,7 +6,6 @@
 -----
 
 ![image](https://github.com/user-attachments/assets/cbe46604-2b42-40ed-b774-c7f090db8c0e)
-
 -----
 
 <p>
