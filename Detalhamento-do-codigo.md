@@ -2,7 +2,6 @@
 -----
 
 <p>Criação da função principal main que inicializa o materialAPP juntamente com o widget da pagina principal, após isso é iniciada a classe StatefulWidget MainApp que cria um estado dentro da própria classe.</p>
-
 -----
 
 ![image](https://github.com/user-attachments/assets/cbe46604-2b42-40ed-b774-c7f090db8c0e)
