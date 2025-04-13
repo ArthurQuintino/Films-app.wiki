@@ -9,6 +9,7 @@
 
 <p>
 Criação da classe MainAPP, que herda os estados da classe MainApp. Logo após, é criada uma List com base no modelo da classe, contendo os atributos e seus respectivos tipos de dados. Em seguida, é declarada uma variável total, que futuramente receberá o length da lista — ou seja, a quantidade de itens que essa lista comporta. Com isso, o conteúdo do arquivo JSON é transformado em uma string, e essa string é então mapeada para a lista de objetos, obedecendo as restrições de tipos de dados definidas nos atributos da classe-modelo.
+
 Após esse mapeamento, o valor do length é atribuído à variável total, e o estado do widget é atualizado automaticamente por conta desse processo de transferência de dados do JSON para a List, juntamente com a atualização da variável total.
 </p>
 
